@@ -2,9 +2,9 @@ import os
 
 
 ENTRY = (
-    "My machine read the sofa's 1.500 as fifteen hundred; "
-    "at 9:36 a.m. the German server read it as one euro fifty, "
-    "and Marta paid it and sent a truck for the sofa."
+    "My machine counted Sanne's family emoji as one passenger; at 6:08 "
+    "p.m. production's old emoji font split it into four people and "
+    "booked the toddler into first class."
 )
 
 
