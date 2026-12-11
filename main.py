@@ -1,8 +1,10 @@
 import os
 
+
 ENTRY = (
-    "My machine read the sofa's 1.500 as fifteen hundred; at 9:36 a.m. "
-    "the German server read it as one euro fifty and sold the sofa."
+    "My machine read the sofa's 1.500 as fifteen hundred; "
+    "at 9:36 a.m. the German server read it as one euro fifty, "
+    "and Marta paid it and sent a truck for the sofa."
 )
 
 
